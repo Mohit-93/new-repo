@@ -1,0 +1,5 @@
+Code for Git Cloning
+>> git clone https://github.com/user_name/repository_name.git
+>> cd repository_name
+>> git status
+>> git remote -v
